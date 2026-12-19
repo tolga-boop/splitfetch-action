@@ -1,5 +1,8 @@
 # SplitFetch workflow cost checker
 
+**Watch one model for 30 days.** Found a model that fits your budget? Check whether it still fits next week. [Compare model costs free](https://splitfetch.com/models) or [set up a SplitFetch budget watch](https://splitfetch.com/workspace?pkg=pypi-splitfetch#watchdog). A one-time $5 buys 100 credits for one watch. Review daily estimates in your workspace. Public rates only. No access to your bill, automatic blocking or renewal. The link identifies this package at checkout. Installing it sends no referral and starts no purchase.
+
+
 [Get the competitor release brief and four more n8n workflows](n8n/agents/README.md)
 
 [Review pull request costs](#what-will-this-pull-request-cost) · [Import five n8n budget gates](n8n/README.md)
